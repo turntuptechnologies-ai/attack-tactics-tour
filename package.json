@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@fontsource/dotgothic16": "^5.0.0",
-    "@fontsource/press-start-2p": "^5.0.0",
+    "@fontsource/press-start-2p": "^5.3.1",
     "@fontsource/zen-kaku-gothic-new": "^5.0.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
