@@ -27,7 +27,7 @@
     "@types/react-dom": "^19.2.5",
     "@types/three": "0.128.0",
     "@vitejs/plugin-react": "^6.1.1",
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.97.0",
     "typescript": "~7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
